@@ -1,8 +1,8 @@
 # Lean ETL Pipeline
 
 ETL em camadas pra praticar extract/transform/load com validação de qualidade
-levada a sério. Simula ordens de manutenção de frota (o tipo de dado que eu mexo
-no dia a dia) e agrega custo por tipo de serviço e regional num SQLite local.
+levada a sério. Simula ordens de manutenção de frota e agrega custo por tipo de
+serviço e regional num SQLite local.
 
 O que faz esse projeto valer a leitura não é o ETL, é onde ficam as checagens.
 
